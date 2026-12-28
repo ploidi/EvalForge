@@ -1,0 +1,5 @@
+{
+  "id": "v1",
+  "label": "Baseline prompt",
+  "template": "Follow this task: $task\nMessage: $input"
+}

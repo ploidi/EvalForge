@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fa">
+  <title>EvalForge · Run comparison</title>
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/styles.css">
+  <script type="module" src="/static/dashboard.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Skip to comparison</a>
+  <aside class="sidebar">
+    <a class="brand" href="/"><img src="/static/icon.svg" width="35" height="35" alt=""><strong>EvalForge</strong></a>
+    <div class="nav-label">Workspace</div>
+    <nav aria-label="Workspace">
+      <a href="#workspace" aria-current="page"><span aria-hidden="true">◫</span> Compare runs</a>
+      <a href="#cases"><span aria-hidden="true">☷</span> Case explorer</a>
+      <a href="#history"><span aria-hidden="true">◷</span> Run history</a>
+    </nav>
+    <div class="sidebar-footer"><span class="dot"></span> Offline workspace<small>Local SQLite storage</small></div>
+  </aside>
+  <main id="workspace">
+    <header class="topbar"><span>Evaluation workspace <span aria-hidden="true">/</span> <strong>Compare runs</strong></span><a href="/openapi.json">API schema ↗</a></header>
+    <div class="content">
+      <header class="page-heading">
+        <div><div class="eyebrow">EXPERIMENTS</div><h1>Run comparison</h1><p>Compare prompt versions and trace changes to individual responses.</p></div>
+        <button id="open-run" class="primary" type="button">＋ New run</button>
+      </header>
+      <section class="run-panel panel" aria-label="Comparison settings">
+        <div class="run-select"><label for="baseline"><span class="dot baseline"></span> Baseline run</label><select id="baseline"></select></div>
+        <div class="versus" aria-hidden="true">vs</div>
+        <div class="run-select"><label for="candidate"><span class="dot candidate"></span> Candidate run</label><select id="candidate"></select></div>
+        <button type="button" id="load-demo" class="secondary">Load demo</button>
+      </section>
+      <div class="simulation"><span aria-hidden="true">◈</span><div><strong>Offline simulation</strong><span> Recorded responses, synthetic timing and token usage. Any configured prices are illustrative.</span></div></div>
+      <p id="notice" class="notice" role="status" hidden></p>
+      <div id="empty" class="panel empty" hidden><h2>Choose two runs to compare</h2><p>Load the 20-case demo or create runs from the catalog.</p></div>
+      <div id="comparison" hidden>
+        <section class="metrics" id="metrics" aria-label="Run metrics"></section>
+        <div class="overview">
+          <section class="panel latency">
+            <div class="panel-heading"><div><h2>Latency distribution</h2><p>Recorded case counts by latency bucket</p></div><div class="legend"><span><i class="dot baseline"></i> Baseline</span><span><i class="dot candidate"></i> Candidate</span></div></div>
+            <div id="chart"></div>
+          </section>
+          <section class="panel breakdown">
+            <div class="panel-heading"><div><h2>Outcome breakdown</h2><p>All scheduled cases</p></div></div>
+            <div id="outcomes"></div>
+            <div id="usage" class="usage"></div>
+          </section>
+        </div>
+        <section class="panel explorer" id="cases">
+          <div class="panel-heading"><div><h2>Case explorer</h2><p>Select a case to compare its responses and evaluation details.</p></div><div class="explorer-tools"><div class="export-links"><a id="compare-json" aria-label="Download comparison JSON">JSON</a><a id="compare-csv" aria-label="Download comparison CSV">CSV</a></div><label class="filter">Filter <select id="filter"><option value="all">All cases</option><option value="regression">Regressions</option><option value="improvement">Improvements</option><option value="nonpass">Any non-pass</option></select></label></div></div>
+          <div class="table-wrap"><table><thead><tr><th>Case</th><th>Input</th><th>Baseline</th><th>Candidate</th><th>Change</th></tr></thead><tbody id="case-rows"></tbody></table></div>
+        </section>
+      </div>
+      <section class="panel history" id="history">
+        <div class="panel-heading"><div><h2>Run history</h2><p>Completed experiments and downloadable reports.</p></div><button id="more-history" class="secondary" hidden>Load more</button></div>
+        <div class="table-wrap"><table><thead><tr><th>Run</th><th>Dataset</th><th>Success</th><th>Created</th><th>Export</th></tr></thead><tbody id="history-rows"></tbody></table></div>
+      </section>
+    </div>
+  </main>
+  <dialog id="run-dialog" aria-labelledby="run-heading">
+    <form id="run-form">
+      <div class="panel-heading"><div><h2 id="run-heading">Create replay run</h2><p>Execute a catalog fixture offline.</p></div><button type="button" class="secondary" data-close="run-dialog" aria-label="Close run form">×</button></div>
+      <label for="dataset">Dataset</label><select id="dataset" required></select>
+      <label for="prompt">Prompt version</label><select id="prompt" required></select>
+      <label for="provider">Provider</label><select id="provider" required></select>
+      <p id="form-feedback" role="status"></p>
+      <button type="submit" class="primary">Run evaluation</button>
+    </form>
+  </dialog>
+  <dialog id="case-dialog" aria-labelledby="case-heading">
+    <div class="panel-heading"><div><h2 id="case-heading">Case details</h2><p id="case-input"></p></div><button type="button" class="secondary" data-close="case-dialog" aria-label="Close case details">×</button></div>
+    <div class="expected"><h3>Expected output</h3><pre id="expected"></pre></div>
+    <div id="responses" class="responses"></div>
+  </dialog>
+</body>
+</html>

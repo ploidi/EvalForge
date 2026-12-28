@@ -1,0 +1,5 @@
+{
+  "id": "v2",
+  "label": "Candidate prompt",
+  "template": "Extract the requested answer from the message. Return only the requested format.\nTask: $task\nMessage: $input"
+}

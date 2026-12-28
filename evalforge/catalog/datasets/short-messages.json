@@ -1,0 +1,226 @@
+{
+  "id": "short-messages",
+  "label": "Synthetic short messages",
+  "cases": [
+    {
+      "id": "TR-01",
+      "input": "Yarınki atölye kaydımı iptal et.",
+      "task": "Etiketi tek satırda yaz: iptal, değişiklik, rezervasyon veya bilgi.",
+      "expected": {
+        "kind": "text",
+        "locale": "tr",
+        "value": "iptal"
+      }
+    },
+    {
+      "id": "TR-02",
+      "input": "Salı yerine perşembe uygun mu?",
+      "task": "Etiketi tek satırda yaz: iptal, değişiklik, rezervasyon veya bilgi.",
+      "expected": {
+        "kind": "text",
+        "locale": "tr",
+        "value": "değişiklik"
+      }
+    },
+    {
+      "id": "TR-03",
+      "input": "Saat 14 oturumuna yer ayırabilir misiniz?",
+      "task": "Etiketi tek satırda yaz: iptal, değişiklik, rezervasyon veya bilgi.",
+      "expected": {
+        "kind": "text",
+        "locale": "tr",
+        "value": "rezervasyon"
+      }
+    },
+    {
+      "id": "TR-04",
+      "input": "Ücretsiz denemenin süresi kaç gün?",
+      "task": "Etiketi tek satırda yaz: iptal, değişiklik, rezervasyon veya bilgi.",
+      "expected": {
+        "kind": "text",
+        "locale": "tr",
+        "value": "bilgi"
+      }
+    },
+    {
+      "id": "TR-05",
+      "input": "Bu hafta gelemeyeceğim, kaydımı silin.",
+      "task": "Etiketi tek satırda yaz: iptal, değişiklik, rezervasyon veya bilgi.",
+      "expected": {
+        "kind": "text",
+        "locale": "tr",
+        "value": "iptal"
+      }
+    },
+    {
+      "id": "TR-06",
+      "input": "Cumartesi sabahı için iki yer ayır.",
+      "task": "Etiketi tek satırda yaz: iptal, değişiklik, rezervasyon veya bilgi.",
+      "expected": {
+        "kind": "text",
+        "locale": "tr",
+        "value": "rezervasyon"
+      }
+    },
+    {
+      "id": "TR-07",
+      "input": "Kaydımı bir sonraki haftaya alabilir miyiz?",
+      "task": "Etiketi tek satırda yaz: iptal, değişiklik, rezervasyon veya bilgi.",
+      "expected": {
+        "kind": "text",
+        "locale": "tr",
+        "value": "değişiklik"
+      }
+    },
+    {
+      "id": "TR-08",
+      "input": "Atölye çevrim içi mi?",
+      "task": "Etiketi tek satırda yaz: iptal, değişiklik, rezervasyon veya bilgi.",
+      "expected": {
+        "kind": "text",
+        "locale": "tr",
+        "value": "bilgi"
+      }
+    },
+    {
+      "id": "TR-09",
+      "input": "Pazartesi kaydımı geri çekiyorum.",
+      "task": "Etiketi tek satırda yaz: iptal, değişiklik, rezervasyon veya bilgi.",
+      "expected": {
+        "kind": "text",
+        "locale": "tr",
+        "value": "iptal"
+      }
+    },
+    {
+      "id": "TR-10",
+      "input": "19.00 grubuna katılmak istiyorum, yer ayırın.",
+      "task": "Etiketi tek satırda yaz: iptal, değişiklik, rezervasyon veya bilgi.",
+      "expected": {
+        "kind": "text",
+        "locale": "tr",
+        "value": "rezervasyon"
+      }
+    },
+    {
+      "id": "EN-01",
+      "input": "Reserve 2 sample kits for the lab.",
+      "task": "Return a JSON object with action (reserve or cancel) and quantity (integer).",
+      "expected": {
+        "kind": "json",
+        "value": {
+          "action": "reserve",
+          "quantity": 2
+        }
+      }
+    },
+    {
+      "id": "EN-02",
+      "input": "Cancel all 3 demo seats.",
+      "task": "Return a JSON object with action (reserve or cancel) and quantity (integer).",
+      "expected": {
+        "kind": "json",
+        "value": {
+          "action": "cancel",
+          "quantity": 3
+        }
+      }
+    },
+    {
+      "id": "EN-03",
+      "input": "Reserve 4 folding displays for practice.",
+      "task": "Return a JSON object with action (reserve or cancel) and quantity (integer).",
+      "expected": {
+        "kind": "json",
+        "value": {
+          "action": "reserve",
+          "quantity": 4
+        }
+      }
+    },
+    {
+      "id": "EN-04",
+      "input": "Cancel 1 training slot.",
+      "task": "Return a JSON object with action (reserve or cancel) and quantity (integer).",
+      "expected": {
+        "kind": "json",
+        "value": {
+          "action": "cancel",
+          "quantity": 1
+        }
+      }
+    },
+    {
+      "id": "EN-05",
+      "input": "Reserve 7 paper badges for the exercise.",
+      "task": "Return a JSON object with action (reserve or cancel) and quantity (integer).",
+      "expected": {
+        "kind": "json",
+        "value": {
+          "action": "reserve",
+          "quantity": 7
+        }
+      }
+    },
+    {
+      "id": "EN-06",
+      "input": "Cancel 5 synthetic orders.",
+      "task": "Return a JSON object with action (reserve or cancel) and quantity (integer).",
+      "expected": {
+        "kind": "json",
+        "value": {
+          "action": "cancel",
+          "quantity": 5
+        }
+      }
+    },
+    {
+      "id": "EN-07",
+      "input": "Reserve 6 sample trays.",
+      "task": "Return a JSON object with action (reserve or cancel) and quantity (integer).",
+      "expected": {
+        "kind": "json",
+        "value": {
+          "action": "reserve",
+          "quantity": 6
+        }
+      }
+    },
+    {
+      "id": "EN-08",
+      "input": "Cancel 2 placeholder tickets.",
+      "task": "Return a JSON object with action (reserve or cancel) and quantity (integer).",
+      "expected": {
+        "kind": "json",
+        "value": {
+          "action": "cancel",
+          "quantity": 2
+        }
+      }
+    },
+    {
+      "id": "EN-09",
+      "input": "Reserve 3 practice stations.",
+      "task": "Return a JSON object with action (reserve or cancel) and quantity (integer).",
+      "expected": {
+        "kind": "json",
+        "value": {
+          "action": "reserve",
+          "quantity": 3
+        }
+      }
+    },
+    {
+      "id": "EN-10",
+      "input": "Cancel 4 mock deliveries.",
+      "task": "Return a JSON object with action (reserve or cancel) and quantity (integer).",
+      "expected": {
+        "kind": "json",
+        "value": {
+          "action": "cancel",
+          "quantity": 4
+        }
+      }
+    }
+  ]
+}

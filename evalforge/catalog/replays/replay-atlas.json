@@ -1,0 +1,292 @@
+{
+  "id": "replay-atlas",
+  "label": "Atlas Replay",
+  "fixtures": {
+    "short-messages": {
+      "v1": {
+        "prompt_fingerprint": "d4eb111b1a1eb297a3ad5a8e9aa023392dc3238ef4d114096bec5fe0b2d82b7b",
+        "cases": {
+          "TR-01": {
+            "status": "ok",
+            "response": "iptal",
+            "latency_ms": 114,
+            "input_tokens": 41,
+            "output_tokens": 4
+          },
+          "TR-02": {
+            "status": "ok",
+            "response": "değişiklik",
+            "latency_ms": 143,
+            "input_tokens": 42,
+            "output_tokens": 5
+          },
+          "TR-03": {
+            "status": "ok",
+            "response": "rezervasyon",
+            "latency_ms": 172,
+            "input_tokens": 43,
+            "output_tokens": 6
+          },
+          "TR-04": {
+            "status": "ok",
+            "response": "bilgi",
+            "latency_ms": 94,
+            "input_tokens": 44,
+            "output_tokens": 7
+          },
+          "TR-05": {
+            "status": "ok",
+            "response": "iptal",
+            "latency_ms": 123,
+            "input_tokens": 45,
+            "output_tokens": 8
+          },
+          "TR-06": {
+            "status": "ok",
+            "response": "rezervasyon",
+            "latency_ms": 152,
+            "input_tokens": 46,
+            "output_tokens": 9
+          },
+          "TR-07": {
+            "status": "ok",
+            "response": "değişiklik",
+            "latency_ms": 181,
+            "input_tokens": 47,
+            "output_tokens": 10
+          },
+          "TR-08": {
+            "status": "ok",
+            "response": "bilgi",
+            "latency_ms": 103,
+            "input_tokens": 48,
+            "output_tokens": 3
+          },
+          "TR-09": {
+            "status": "ok",
+            "response": "değişiklik",
+            "latency_ms": 132,
+            "input_tokens": 49,
+            "output_tokens": 4
+          },
+          "TR-10": {
+            "status": "ok",
+            "response": "rezervasyon",
+            "latency_ms": 161,
+            "input_tokens": 50,
+            "output_tokens": 5
+          },
+          "EN-01": {
+            "status": "ok",
+            "response": "{\"action\": \"reserve\", \"quantity\": 2}",
+            "latency_ms": 190,
+            "input_tokens": 51,
+            "output_tokens": 6
+          },
+          "EN-02": {
+            "status": "ok",
+            "response": "{\"action\": \"cancel\", \"quantity\": 3}",
+            "latency_ms": 112,
+            "input_tokens": 52,
+            "output_tokens": 7
+          },
+          "EN-03": {
+            "status": "ok",
+            "response": "{\"action\": \"reserve\", \"quantity\": 4}",
+            "latency_ms": 141,
+            "input_tokens": 53,
+            "output_tokens": 8
+          },
+          "EN-04": {
+            "status": "ok",
+            "response": "{\"action\": \"cancel\", \"quantity\": 1}",
+            "latency_ms": 170,
+            "input_tokens": 54,
+            "output_tokens": 9
+          },
+          "EN-05": {
+            "status": "ok",
+            "response": "{\"action\": \"reserve\", \"quantity\": 7}",
+            "latency_ms": 92,
+            "input_tokens": 55,
+            "output_tokens": 10
+          },
+          "EN-06": {
+            "status": "ok",
+            "response": "{\"action\": \"cancel\", \"quantity\": 99}",
+            "latency_ms": 121,
+            "input_tokens": 56,
+            "output_tokens": 3
+          },
+          "EN-07": {
+            "status": "ok",
+            "response": "{\"action\": \"reserve\", \"quantity\": 6}",
+            "latency_ms": 150,
+            "input_tokens": 57,
+            "output_tokens": 4
+          },
+          "EN-08": {
+            "status": "ok",
+            "response": "{\"action\": \"cancel\", \"quantity\": 2, \"note\": \"extra field\"}",
+            "latency_ms": 179,
+            "input_tokens": 58,
+            "output_tokens": 5
+          },
+          "EN-09": {
+            "status": "timeout",
+            "latency_ms": 300,
+            "error_code": "replay_timeout"
+          },
+          "EN-10": {
+            "status": "timeout",
+            "latency_ms": 300,
+            "error_code": "replay_timeout"
+          }
+        },
+        "dataset_fingerprint": "c48f7a1bbf123ee824e2d16bbd12f27a9b64b03c440fe42954661605bd57685d"
+      },
+      "v2": {
+        "prompt_fingerprint": "8785c16d4f56ac20e74dd91e5b0cfbf247813c133a74f2365415fde64af194dc",
+        "cases": {
+          "TR-01": {
+            "status": "ok",
+            "response": "iptal",
+            "latency_ms": 121,
+            "input_tokens": 41,
+            "output_tokens": 4
+          },
+          "TR-02": {
+            "status": "ok",
+            "response": "değişiklik",
+            "latency_ms": 150,
+            "input_tokens": 42,
+            "output_tokens": 5
+          },
+          "TR-03": {
+            "status": "ok",
+            "response": "değişiklik",
+            "latency_ms": 179,
+            "input_tokens": 43,
+            "output_tokens": 6
+          },
+          "TR-04": {
+            "status": "ok",
+            "response": "bilgi",
+            "latency_ms": 101,
+            "input_tokens": 44,
+            "output_tokens": 7
+          },
+          "TR-05": {
+            "status": "ok",
+            "response": "iptal",
+            "latency_ms": 130,
+            "input_tokens": 45,
+            "output_tokens": 8
+          },
+          "TR-06": {
+            "status": "ok",
+            "response": "rezervasyon",
+            "latency_ms": 159,
+            "input_tokens": 46,
+            "output_tokens": 9
+          },
+          "TR-07": {
+            "status": "ok",
+            "response": "değişiklik",
+            "latency_ms": 188,
+            "input_tokens": 47,
+            "output_tokens": 10
+          },
+          "TR-08": {
+            "status": "ok",
+            "response": "değişiklik",
+            "latency_ms": 110,
+            "input_tokens": 48,
+            "output_tokens": 3
+          },
+          "TR-09": {
+            "status": "ok",
+            "response": "değişiklik",
+            "latency_ms": 139,
+            "input_tokens": 49,
+            "output_tokens": 4
+          },
+          "TR-10": {
+            "status": "ok",
+            "response": "rezervasyon",
+            "latency_ms": 168,
+            "input_tokens": 50,
+            "output_tokens": 5
+          },
+          "EN-01": {
+            "status": "ok",
+            "response": "{\"action\": \"reserve\", \"quantity\": 2}",
+            "latency_ms": 197,
+            "input_tokens": 51,
+            "output_tokens": 6
+          },
+          "EN-02": {
+            "status": "ok",
+            "response": "{\"action\": \"cancel\", \"quantity\": 3}",
+            "latency_ms": 119,
+            "input_tokens": 52,
+            "output_tokens": 7
+          },
+          "EN-03": {
+            "status": "ok",
+            "response": "{\"action\": \"reserve\", \"quantity\": 4}",
+            "latency_ms": 148,
+            "input_tokens": 53,
+            "output_tokens": 8
+          },
+          "EN-04": {
+            "status": "ok",
+            "response": "{\"action\": \"cancel\", \"quantity\": 1}",
+            "latency_ms": 177,
+            "input_tokens": 54,
+            "output_tokens": 9
+          },
+          "EN-05": {
+            "status": "ok",
+            "response": "{\"action\": \"reserve\", \"quantity\": 7}",
+            "latency_ms": 99,
+            "input_tokens": 55,
+            "output_tokens": 10
+          },
+          "EN-06": {
+            "status": "ok",
+            "response": "{\"action\": \"cancel\", \"quantity\": 99}",
+            "latency_ms": 128,
+            "input_tokens": 56,
+            "output_tokens": 3
+          },
+          "EN-07": {
+            "status": "ok",
+            "response": "{\"action\": \"reserve\", \"quantity\": 6}",
+            "latency_ms": 157,
+            "input_tokens": 57,
+            "output_tokens": 4
+          },
+          "EN-08": {
+            "status": "ok",
+            "response": "{\"action\": \"cancel\", \"quantity\": 2, \"note\": \"extra field\"}",
+            "latency_ms": 186,
+            "input_tokens": 58,
+            "output_tokens": 5
+          },
+          "EN-09": {
+            "status": "timeout",
+            "latency_ms": 300,
+            "error_code": "replay_timeout"
+          },
+          "EN-10": {
+            "status": "timeout",
+            "latency_ms": 300,
+            "error_code": "replay_timeout"
+          }
+        },
+        "dataset_fingerprint": "c48f7a1bbf123ee824e2d16bbd12f27a9b64b03c440fe42954661605bd57685d"
+      }
+    }
+  }
+}
