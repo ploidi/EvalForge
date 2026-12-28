@@ -1,5 +1,9 @@
 # EvalForge
 
+[![CI](https://github.com/ploidi/EvalForge/actions/workflows/ci.yml/badge.svg)](https://github.com/ploidi/EvalForge/actions/workflows/ci.yml)
+
+[Demo walkthrough](docs/demo.md) · [Verification](docs/verification.md) · [Architecture](docs/architecture.md)
+
 Offline LLM evaluation and prompt regression testing. EvalForge pairs deterministic scoring with a FastAPI dashboard and SQLite experiment history so a developer can trace a metric change back to the exact response.
 
 ![EvalForge comparing Atlas Replay v1 and v2 with a latency histogram, outcome breakdown and two regressions](docs/media/comparison.png)
