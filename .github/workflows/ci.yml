@@ -1,0 +1,40 @@
+name: EvalForge CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-dev.txt
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m pip check
+      - run: python -m pytest -q
+      - run: python -m evalforge demo --db "${RUNNER_TEMP}/evalforge.sqlite3"
+      - run: node --check evalforge/static/dashboard.js
+
+  container:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose up --build --wait
+      - run: curl --fail --silent http://127.0.0.1:8000/api/catalog
+      - run: >-
+          curl --fail --silent http://127.0.0.1:8000/api/runs
+          -H 'Content-Type: application/json'
+          -d '{"dataset":"short-messages","prompt":"v1","provider":"replay-atlas"}'
+      - if: always()
+        run: docker compose down -v
